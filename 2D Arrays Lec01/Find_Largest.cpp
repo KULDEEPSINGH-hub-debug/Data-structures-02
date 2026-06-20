@@ -1,0 +1,27 @@
+#include<iostream>
+#include<climits>
+using namespace std;
+int main(){
+    int m,n;
+    cout<<"Enter the no of rows : ";
+    cin>>m;
+    cout<<"Enter the no of columns : ";
+    cin>>n;
+    int arr[m][n];
+    cout<<"Enter Elements of Array : ";
+    for(int i=0;i<m;i++){
+        for(int j=0;j<n;j++){
+            cin>>arr[i][j];
+        }
+    }
+    // Display
+    int max = INT_MIN;
+    for(int i=0;i<m;i++){
+        for(int j=0;j<n;j++){
+            if(max<arr[i][j]) max = arr[i][j];
+        }
+    }
+
+    cout<<"Maximum Element is : "<<max;
+    return 0;
+}
